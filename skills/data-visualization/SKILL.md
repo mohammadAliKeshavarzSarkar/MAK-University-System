@@ -13,10 +13,11 @@ A repository skill must be deliberately loaded by an agent; storing it on GitHub
 ## Source and authority
 
 1. Follow [academic quality](../../standards/academic-quality.md) and [source integrity](../../standards/source-integrity.md), including user-provided datasets and course constraints.
-2. Inspect the **actual data, metadata and column meanings** before plotting. Don't silently replace a missing dataset with made-up values.
-3. Treat every illustration in [the example](examples/README.md) as **synthetic** unless verified otherwise.
-4. For presentation output, use the [FRAME production skill](../frame-presentations/SKILL.md) and [guidebook](../../design/frame-guidebook.md).
-5. Do not confuse a gallery example, library marketing page or illustrative chart with validated research evidence.
+2. For mathematical labels, derivations and quantitative examples, follow [MAK / MATH](../mathematical-communication/SKILL.md) and its [mathematical quality standard](../../standards/mathematical-quality.md); verify equation and label rendering in the exported figure.
+3. Inspect the **actual data, metadata and column meanings** before plotting. Don't silently replace a missing dataset with made-up values.
+4. Treat every illustration in [the example](examples/README.md) as **synthetic** unless verified otherwise.
+5. For presentation output, use the [FRAME production skill](../frame-presentations/SKILL.md) and [guidebook](../../design/frame-guidebook.md).
+6. Do not confuse a gallery example, library marketing page or illustrative chart with validated research evidence.
 
 ## Tool selection — choose by task, not popularity
 

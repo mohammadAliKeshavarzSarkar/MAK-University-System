@@ -128,7 +128,7 @@ Lucide is the **default general-purpose icon library** for FRAME and other MAK U
 
 ### Equations and worked numerical examples
 
-- Use **editable PowerPoint text and shapes** for formulas when this preserves correctness; align independently editable numerators, denominators, operators, and fraction bars.
+- Follow the required [MAK / MATH standard](../standards/mathematical-quality.md) and [typesetting guidance](../skills/mathematical-communication/TYPESETTING.md). Prefer verified native Office equations for editable complex mathematics. When that path is unavailable, use tested vector artwork or padded, high-resolution transparent raster artwork and preserve the canonical equation source. Simple inline mathematical labels may remain native text; improvised text-box fractions and Unicode approximations are not the default for complex display mathematics. Dedicated math typography complements Inter rather than replacing it.
 - Define all variables and the positive class before calculating classification metrics.
 - Recalculate derived results from displayed counts; check totals, percentages, and rounding.
 - Label synthetic counts and illustrative scenarios as such. Never imply that they came from a trained model or empirical study.
@@ -201,6 +201,7 @@ The linked resume Canva draft contains some placeholder language and a universit
 - [ ] Every slide advances one clear teaching point; source claims are traceable.
 - [ ] Equations, sample totals, percentages, chart values and rounding independently recalculated.
 - [ ] Connectors, labels and equation parts checked at full-slide projection scale.
+- [ ] Every math-bearing slide passes the [MAK / MATH release gate](../skills/mathematical-communication/VALIDATION.md), including source preservation and target-format rendering; disclose untested compatibility.
 - [ ] Editable chart objects and their embedded data verified when editability is promised.
 - [ ] Font size, contrast, labels, RTL/LTR layout and color-independent distinctions checked.
 - [ ] No clipped content, out-of-bounds shapes, accidental font substitutions or distorted images.

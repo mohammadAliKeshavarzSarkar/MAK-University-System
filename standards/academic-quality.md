@@ -13,6 +13,7 @@
 - Define terms and distinguish related concepts carefully.
 - Explain the reasoning or mechanism, not only a list of terms.
 - Check formulas, notation, pseudocode, units, variable definitions, architectural flows, and code behavior.
+- For mathematical content, follow the required [mathematical quality standard](mathematical-quality.md) and [MAK / MATH workflow](../skills/mathematical-communication/SKILL.md). Semantic correctness and typesetting/rendering are separate checks.
 - Separate demonstration data from actual experimental results.
 - Explain limitations, trade-offs, assumptions, and sources of uncertainty.
 
@@ -41,6 +42,7 @@
 - [ ] Examples and numbers clearly identified
 - [ ] Grammar, typography, and directionality reviewed
 - [ ] Figures, charts, and equations readable and correct
+- [ ] Mathematical release gate completed where applicable; missing checks disclosed
 - [ ] No clipped/overflowing content or broken external assets
 - [ ] Final exports open successfully and match expectations
 
