@@ -5,7 +5,7 @@ description: Plan, build, revise, and quality-check university presentation deck
 
 # FRAME — Presentation Architecture | Design & Production
 
-**Workflow version:** 0.2 — pilot-informed working standard (2026-11-23)  
+**Workflow version:** 0.3 — mathematical quality integration (2026-12-26)  
 **Scope:** University and technical presentations, including samples and existing-deck reviews.
 
 This is a **repository workflow instruction**, not an automatically installed ChatGPT skill. An agent must load it and the referenced standards; it must not claim this file governs conversations where it has not been consulted.
@@ -16,8 +16,9 @@ Read in this order when accessible:
 
 1. [Academic quality standard](../../standards/academic-quality.md).
 2. [Source integrity standard](../../standards/source-integrity.md).
-3. [FRAME guidebook, v0.3 candidate](../../design/frame-guidebook.md).
-4. Course brief, assessment rubric, user-supplied lectures/papers, and current user corrections.
+3. For mathematical content, [Mathematical quality standard](../../standards/mathematical-quality.md) and [MAK / MATH production skill](../mathematical-communication/SKILL.md).
+4. [FRAME guidebook, v0.3 candidate](../../design/frame-guidebook.md).
+5. Course brief, assessment rubric, user-supplied lectures/papers, and current user corrections.
 
 Current user directions and actual university requirements take precedence over repository defaults. If an essential source is unavailable, explain the limitation; never imply it has been reviewed. Distinguish source facts, verified outside research, interpretations, examples, and assumptions.
 
@@ -87,7 +88,7 @@ Treat the [guidebook](../../design/frame-guidebook.md) as the single visual refe
 **Equations and worked examples**
 - Define variables and classes before using abbreviations such as TP, FP, TN and FN.
 - Independently recompute numerical examples, percentages, totals and rounded results.
-- Prefer editable PowerPoint elements for formulas when they preserve mathematical clarity; align numerators, denominators, operators and fraction bars.
+- Use structured equation source and the [MAK / MATH typesetting hierarchy](../mathematical-communication/TYPESETTING.md). Prefer verified native Office equations where editability matters; otherwise choose a tested vector or high-resolution transparent raster fallback and retain canonical source. Do not construct complex display equations from improvised Unicode or loosely aligned text boxes. Simple inline labels may remain native text.
 - Identify illustrative/synthetic counts and model outputs explicitly. Never present them as measurements.
 
 **Charts**
@@ -121,7 +122,7 @@ Do not declare the deck complete solely because the PowerPoint file was saved.
 1. Check slide count, overall structure and available speaker notes.
 2. Programmatically inspect slide bounds and layout overflow where possible.
 3. Render to a slide preview or PDF; visually inspect representative *and* dense slides at full-page scale.
-4. Check font substitutions, cropped text/images, contrast, chart labels, connectors, equation alignment, and RTL/LTR behavior. In bilingual token diagrams verify the left/right *object order*, not only the direction of the text inside each object.
+4. Check font substitutions, cropped text/images, contrast, chart labels, connectors, equation alignment, and RTL/LTR behavior. Apply the [mathematical release gate](../mathematical-communication/VALIDATION.md) to every math-bearing slide, including diagram labels and speaker notes; inspect each rendered equation at slide scale and confirm its notation against the canonical source. In bilingual token diagrams verify the left/right *object order*, not only the direction of the text inside each object.
 5. Verify the final requested files can open. For decks with images, apply the [visual-assets QA gate](../visual-assets/PRODUCTION-QA.md) to the actual package and rendered output. If charts are meant to be editable, confirm they are real PowerPoint charts, not just screenshots.
 6. Provide an editable PPTX by default for a deck request. Deliver a PDF additionally **when requested**; don't infer every request needs PDF.
 7. Disclose any verification step you could not perform. Do not claim classroom projection or font installation was tested without doing so.

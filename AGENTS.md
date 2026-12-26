@@ -9,8 +9,9 @@ For any university-related task using this repository:
 1. Read [README.md](README.md) to establish the project scope.
 2. Read [standards/academic-quality.md](standards/academic-quality.md).
 3. Read [standards/source-integrity.md](standards/source-integrity.md).
-4. Read only the workflow relevant to the task. For presentations use [skills/frame-presentations/SKILL.md](skills/frame-presentations/SKILL.md), then [design/frame-guidebook.md](design/frame-guidebook.md).
-5. Apply explicit current task instructions, course rubrics and provided source materials. Do not assume repository defaults override them.
+4. For tasks containing mathematical notation, equations, quantitative derivations or mathematical diagram/chart labels, read [standards/mathematical-quality.md](standards/mathematical-quality.md) and [MAK / MATH](skills/mathematical-communication/SKILL.md). Apply the mathematical release gate before delivering an artifact.
+5. Read only the workflow relevant to the task. For presentations use [skills/frame-presentations/SKILL.md](skills/frame-presentations/SKILL.md), then [design/frame-guidebook.md](design/frame-guidebook.md).
+6. Apply explicit current task instructions, course rubrics and provided source materials. Do not assume repository defaults override them.
 
 ## Design learning workflows
 

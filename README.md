@@ -14,6 +14,7 @@ This is a version-controlled knowledge repository, not a software application, c
 | --- | --- |
 | Understand how the system works | [Agent guidance](AGENTS.md) |
 | Check academic and scientific quality | [Academic quality](standards/academic-quality.md) · [Source integrity](standards/source-integrity.md) |
+| Typeset, verify, or audit mathematics | [Mathematical quality](standards/mathematical-quality.md) · [MAK / MATH workflow](skills/mathematical-communication/SKILL.md) |
 | Plan, design, or review a presentation | [FRAME production workflow](skills/frame-presentations/SKILL.md) · [Design guidebook](design/frame-guidebook.md) |
 | Study visual design | [Design Learning](skills/design-learning/SKILL.md) |
 | Find, create, refine, and embed presentation images | [FRAME / IMAGE](skills/visual-assets/SKILL.md) |
@@ -25,7 +26,7 @@ This is a version-controlled knowledge repository, not a software application, c
 ```mermaid
 flowchart TD
     MAK["MAK University System"]
-    ST["Academic quality & source integrity"]
+    ST["Academic quality, source integrity & mathematical quality"]
     FRAME["FRAME — Presentation production"]
     DL["Design Learning"]
     IMG["FRAME / IMAGE — Visual assets"]
@@ -54,6 +55,10 @@ FRAME is the implemented presentation workflow for technical, university, resear
 Its design foundation uses Swiss-inspired grid composition, Inter for Latin-script typography, Lucide-first iconography, and the working MAK color tokens Paper `#F5F3EE`, Ink `#161616`, and Signal `#E64B3C`. Persian companion typography and some brand details remain open for testing.
 
 Read the [production skill](skills/frame-presentations/SKILL.md), [guidebook](design/frame-guidebook.md), and [iconography standard](design/iconography.md). The [Lucide starter assets](assets/icons/lucide/) retain their upstream licensing notice.
+
+## MAK / MATH — Mathematical Communication & Production
+
+A shared standard for mathematical correctness, structured typesetting and final-render verification. Use it for equations, derivations, mathematical diagrams and quantitative examples in presentations, reports, notebooks and scientific figures. The [production skill](skills/mathematical-communication/SKILL.md) includes [typesetting guidance](skills/mathematical-communication/TYPESETTING.md), a [release gate](skills/mathematical-communication/VALIDATION.md) and a [reproducible example](skills/mathematical-communication/examples/README.md). Native equation editability and target-application compatibility must be verified, not assumed. The regression specimen is not a general symbolic verifier or an installed dependency.
 
 ## Learning and scientific communication
 
@@ -100,7 +105,7 @@ A Markdown skill is reusable workflow guidance. It does not automatically instal
 ```text
 MAK-University-System/
 ├── AGENTS.md          # Agent navigation and working conventions
-├── standards/         # Academic quality and source integrity
+├── standards/         # Academic, source and mathematical quality
 ├── skills/            # Production workflows and learning modules
 │   └── data-visualization/examples/
 ├── design/            # FRAME guidebook and iconography
